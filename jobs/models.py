@@ -33,6 +33,7 @@ class Job(models.Model):
     error = models.TextField(blank=True)
     celery_task_id =models.CharField(max_length=100, blank=True)
     finished_at = models.DateTimeField(null=True, blank=True)
+    started_at= models.DateTimeField(null=True, blank=True)
 
 
 class JobLog(models.Model):
